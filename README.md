@@ -58,7 +58,7 @@ El sistema se sigue desarrollando: ya tiene módulos de **inventario** (qué com
 | | | |
 |---|---|---|
 | ![Inventario](img/slateprocessiq/10-inventario.jpg) Inventario | ![Contabilidad](img/slateprocessiq/11-contabilidad.jpg) Pasar a contabilidad | ![Por revisar](img/slateprocessiq/12-por-revisar.jpg) Por revisar |
-| ![Módulos](img/slateprocessiq/13-administrador-modulos.jpg) Administrador de módulos | ![Entrada](img/slateprocessiq/00-entrada.jpg) Acceso con doble verificación | |
+| ![Módulos](img/slateprocessiq/13-administrador-modulos.jpg) Administrador de módulos | | |
 
 ## CareerPilot AI — asistente de búsqueda de empleo
 Lee las alertas de empleo del correo (solo lectura), puntúa cada vacante con IA local y manda tarjetas a Telegram. Con «Me interesa» prepara la carta y las respuestas; la postulación final la hace la persona, para no arriesgar su cuenta. Aprende de las respuestas que le das, ignora alertas viejas, revisa el correo cada 30 minutos, responde a los botones al instante, lleva un resumen de postulaciones y cada persona puede usarlo con su propio correo y su propio bot de Telegram (acceso por invitación al repositorio privado).
