@@ -9,7 +9,7 @@ Desarrollo backend en Python, automatización y mejora de procesos. Ingeniería 
 ## SlateProcessIQ — automatización de facturación y pagos
 Plataforma multiempresa que automatiza el ciclo de facturación de una EPS colombiana: descarga las facturas electrónicas, las lee, las valida y las envía a quien corresponde, y genera las planillas de pago con su consecutivo.
 
-**Resultados (2026):** más de 6.000 facturas y 330 planillas procesadas · unas 600 horas de trabajo manual ahorradas (estimado).
+**Resultados en producción (2026):** más de 6.000 facturas y 330 planillas procesadas · más de 340 proveedores gestionados · un paquete de pago se procesa en unos 8 minutos de punta a punta y casi todos los documentos se guardan en segundos · unas 600 horas de trabajo manual ahorradas (estimado a partir de los minutos que tarda cada tarea a mano).
 
 **Cómo está hecho**
 - Tres bots en contenedores (descarga, envío y lectura de planillas) y un portal web.
