@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" font-family="Arial, Helvetica, sans-serif">
+<rect width="900" height="250" fill="#ffffff"/>
+<defs><marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#475569"/></marker></defs>
+<g font-size="13" text-anchor="middle" fill="#0f172a">
+<rect x="10" y="40" width="150" height="70" rx="10" fill="#dbeafe" stroke="#2563eb"/><text x="85" y="70" font-weight="bold">Alertas de empleo</text><text x="85" y="90">LinkedIn · Computrabajo</text>
+<rect x="190" y="40" width="150" height="70" rx="10" fill="#dbeafe" stroke="#2563eb"/><text x="265" y="70" font-weight="bold">Correo (solo lectura)</text><text x="265" y="90">cada 30 min</text>
+<rect x="370" y="40" width="150" height="70" rx="10" fill="#fef3c7" stroke="#d97706"/><text x="445" y="70" font-weight="bold">Filtro + puntaje</text><text x="445" y="90">IA local (Ollama)</text>
+<rect x="550" y="40" width="150" height="70" rx="10" fill="#dcfce7" stroke="#16a34a"/><text x="625" y="70" font-weight="bold">Tarjeta en Telegram</text><text x="625" y="90">carta lista</text>
+<rect x="730" y="40" width="150" height="70" rx="10" fill="#dcfce7" stroke="#16a34a"/><text x="805" y="70" font-weight="bold">Tú decides</text><text x="805" y="90">Me interesa / Descartar</text>
+<rect x="550" y="150" width="150" height="70" rx="10" fill="#fef3c7" stroke="#d97706"/><text x="625" y="180" font-weight="bold">Libreta de respuestas</text><text x="625" y="200">pregunta 1 vez y recuerda</text>
+<rect x="730" y="150" width="150" height="70" rx="10" fill="#ede9fe" stroke="#7c3aed"/><text x="805" y="180" font-weight="bold">Paquete + vacante</text><text x="805" y="200">tú pulsas «Aplicar»</text>
+</g>
+<g stroke="#475569" stroke-width="2" marker-end="url(#a)" fill="none">
+<path d="M160,75 H188"/><path d="M340,75 H368"/><path d="M520,75 H548"/><path d="M700,75 H728"/>
+<path d="M805,110 V148"/><path d="M728,185 H702"/>
+</g>
+<text x="450" y="235" font-size="12" fill="#475569" text-anchor="middle">El bot nunca inicia sesión en tus cuentas ni envía postulaciones: el último clic es de la persona.</text>
+</svg>

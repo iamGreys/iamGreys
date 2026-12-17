@@ -19,9 +19,17 @@ Plataforma multiempresa que automatiza el ciclo de facturación de una EPS colom
 > El código es privado (software de una empresa). Aquí solo se muestra la arquitectura y los resultados.
 
 ## CareerPilot AI — asistente de búsqueda de empleo
-Lee las alertas de empleo del correo (solo lectura), puntúa cada vacante con IA local y manda tarjetas a Telegram. Con «Me interesa» prepara la carta y las respuestas; la postulación final la hace la persona, para no arriesgar su cuenta. Aprende de las respuestas que le das, ignora alertas viejas, corre solo 4 veces al día y cada persona puede usarlo con su propio correo y su propio bot de Telegram (acceso por invitación al repositorio privado).
+Lee las alertas de empleo del correo (solo lectura), puntúa cada vacante con IA local y manda tarjetas a Telegram. Con «Me interesa» prepara la carta y las respuestas; la postulación final la hace la persona, para no arriesgar su cuenta. Aprende de las respuestas que le das, ignora alertas viejas, revisa el correo cada 30 minutos, responde a los botones al instante, lleva un resumen de postulaciones y cada persona puede usarlo con su propio correo y su propio bot de Telegram (acceso por invitación al repositorio privado).
 
-Python · Telegram · Ollama · IMAP.
+Python · Telegram · Ollama · IMAP · SQLite · systemd · 21 pruebas automáticas · sin costo de IA de pago.
+
+![Flujo de CareerPilot](img/careerpilot-flujo.svg)
+
+**En acción** (vacantes y empresas de ejemplo): la tarjeta con puntaje y carta lista, los botones para decidir y el resumen de postulaciones.
+
+![Tarjeta y resumen en Telegram](img/careerpilot-telegram.webp)
+
+**Reglas de seguridad:** nunca inicia sesión en las plataformas, nunca envía una postulación (el último clic es de la persona), lee el correo en solo lectura y los datos personales no salen de la máquina.
 
 ---
-*Capturas y diagramas: próximamente.*
+*Capturas del portal de SlateProcessIQ (con una empresa inventada): próximamente.*
