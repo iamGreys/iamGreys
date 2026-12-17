@@ -19,7 +19,7 @@ Plataforma multiempresa que automatiza el ciclo de facturación de una EPS colom
 > El código es privado (software de una empresa). Aquí solo se muestra la arquitectura y los resultados.
 
 ## CareerPilot AI — asistente de búsqueda de empleo
-Lee las alertas de empleo del correo (solo lectura), puntúa cada vacante con IA local y manda tarjetas a Telegram. Con «Me interesa» prepara la carta y las respuestas; la postulación final la hace la persona, para no arriesgar su cuenta. Aprende de las respuestas que le das.
+Lee las alertas de empleo del correo (solo lectura), puntúa cada vacante con IA local y manda tarjetas a Telegram. Con «Me interesa» prepara la carta y las respuestas; la postulación final la hace la persona, para no arriesgar su cuenta. Aprende de las respuestas que le das, ignora alertas viejas, corre solo 4 veces al día y cada persona puede usarlo con su propio correo y su propio bot de Telegram (acceso por invitación al repositorio privado).
 
 Python · Telegram · Ollama · IMAP.
 
