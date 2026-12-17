@@ -30,9 +30,27 @@ Plataforma multiempresa que automatiza el ciclo de facturación de una EPS colom
 | ![Proveedores](img/slateprocessiq/06-proveedores.jpg) **Proveedores:** ficha, categoría, contrato y último movimiento. | ![Planillas](img/slateprocessiq/07-planillas.jpg) **Planillas de pago:** generadas por el sistema, con seguimiento de trámite y entrega. |
 | ![Subir paquete](img/slateprocessiq/09-planillas-subir-paquete.jpg) **Subir paquete:** un ZIP con los soportes; el sistema los valida y genera la planilla. | ![Contratos](img/slateprocessiq/08-contratos.jpg) **Contratos:** vigencia y aviso cuando están por vencer. |
 
-**Ahorro de tiempo:** el tablero estima las horas de trabajo manual que evita (en la demo, unas 24 en un mes sobre documentos inventados, con 12 minutos por factura y 25 por planilla). Es un **estimado de una empresa de ejemplo**, no un resultado real.
+### Un caso de punta a punta (demostración)
+Una factura de ejemplo entra al sistema, se guarda y se clasifica sola, se sube el paquete de soportes, el sistema lo valida y genera la planilla con su consecutivo, y el tablero se actualiza (66 → 67 facturas del mes).
 
-![Ahorro de tiempo](img/slateprocessiq/04-ahorro-de-tiempo.jpg)
+![Flujo completo de la demostración](img/slateprocessiq/flujo-completo.gif)
+
+| | |
+|---|---|
+| ![Paquete validado](img/slateprocessiq/flujo-06-validado.jpg) **Paquete validado:** vista previa de la planilla antes de numerarla, con los avisos del cotejo. | ![Planilla en la lista](img/slateprocessiq/flujo-09-planilla.jpg) **Planilla generada:** ya aparece en la lista con su número. |
+
+**Y cuando algo falta, frena:** si a un paquete le faltan soportes, el sistema no genera la planilla y dice exactamente qué corregir.
+
+![Paquete frenado por documentos faltantes](img/slateprocessiq/flujo-extra-frenado.jpg)
+
+*Aclaración: el caso lo ejecutó el software real contra una base de prueba; la factura y el paquete se prepararon a mano y no se muestra la descarga desde el buzón ni el envío del correo.*
+
+### Ahorro de tiempo (estimado)
+El tablero calcula las horas de trabajo manual que evita. En la demostración, con esa factura y su planilla, pasa de 23,6 a 24,2 horas en el mes. Es un **estimado con supuestos de ejemplo** (12 minutos por factura y 25 por planilla, que cada empresa ajusta), no una medición. Del lado automático, validar el paquete y armar la planilla tardó 1,4 segundos en una prueba, sin contar reunir los soportes, subirlos ni revisar.
+
+| Antes | Después |
+|---|---|
+| ![Antes](img/slateprocessiq/ahorro-antes.jpg) | ![Después](img/slateprocessiq/ahorro-despues.jpg) |
 
 ### Sigue creciendo hacia un ERP
 El sistema se sigue desarrollando: ya tiene módulos de **inventario** (qué comprar y cuánto alcanza), **pasar a contabilidad** (archivo por lotes para el programa contable), **por revisar** (lo que el sistema no pudo decidir solo) y un **administrador de módulos** para encender solo lo que cada empresa usa.
